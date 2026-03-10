@@ -1,0 +1,10 @@
+.DS_Store
+.env
+**/*.key
+**/*.pem
+**/secrets*
+node_modules/
+memory/
+MEMORY.md
+crm.sqlite3
+crm.memory.json
